@@ -9,7 +9,7 @@ To be solved using Problem Solving approach:
 
 ## Pseudo plan:
 ### Basics
-
+```
 function getComputerChoice {
   computerChoice = randomNumberGenerator(range 0->2) 
     return computerChoice
@@ -37,6 +37,7 @@ function rockPaperScissorsGame {
     console.log("Paper beats rock, you win!")
   }
 }
+```
 
 ### Notes
 - Declaring scenarios && outcomes separately from user input vs random input would be cleaner.
