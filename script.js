@@ -1,6 +1,6 @@
 // Rock paper scissors
-let computerChoice = ""
-let userChoice = ""
+let computerChoice = "";
+let userChoice = "";
 
 // computer logic
 function getComputerChoice(randomNumber) {
@@ -11,23 +11,18 @@ function getComputerChoice(randomNumber) {
   } else if(randomNumber === 1) {
      computerChoice = "paper";
   } else {
-    computerChoice = "scissors"
+    computerChoice = "scissors";
   }
   return computerChoice;
-};
+}
 
-computerChoice = getComputerChoice()
+computerChoice = getComputerChoice();
 // Test if computerChoice returns a random value
 console.log(computerChoice, "hello world");
 
 // user logic
 function getUserChoice(choice) {
   choice = prompt("Choose rock, paper, or scissors");
-
-  if (choice !== "rock" || "paper" || "scissors") {
-    console.log("Wrong input, make your choice again!")
-    choice = prompt("Choose rock, paper, or scissors");
-  }
   return choice;
 }
 
