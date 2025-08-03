@@ -1,6 +1,5 @@
 // Rock paper scissors
 let computerChoice = "";
-const userChoice = "";
 let userScore = 0;
 let computerScore = 0;
 
@@ -52,3 +51,4 @@ const userSelection = getUserChoice();
 const computerSelection = getComputerChoice();
 
 playRound(userSelection, computerSelection);
+
