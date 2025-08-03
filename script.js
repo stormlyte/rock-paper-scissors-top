@@ -35,6 +35,7 @@ function playRound(userChoice, computerChoice) {
 		return userScore++;
 	} else if (humanChoice === computerChoice) {
 		console.log("It is a draw both has", computerChoice, ", try again!");
+		return console.log("It is a draw both has", computerChoice, ", try again!");
 	} else {
 		console.log(
 			"You lose",
@@ -43,12 +44,17 @@ function playRound(userChoice, computerChoice) {
 			computerChoice,
 			", try again!",
 		);
+		return computerScore++
 	}
-	return computerScore++;
 }
 
-const userSelection = getUserChoice();
-const computerSelection = getComputerChoice();
-
-playRound(userSelection, computerSelection);
-
+playRound(getUserChoice(), getComputerChoice());
+console.log("User Score: ", userScore,"Computer Score: ",computerScore)
+playRound(getUserChoice(), getComputerChoice());
+console.log("User Score: ", userScore,"Computer Score: ",computerScore)
+playRound(getUserChoice(), getComputerChoice());
+console.log("User Score: ", userScore,"Computer Score: ",computerScore)
+playRound(getUserChoice(), getComputerChoice());
+console.log("User Score: ", userScore,"Computer Score: ",computerScore)
+playRound(getUserChoice(), getComputerChoice());
+console.log("User Score: ", userScore,"Computer Score: ",computerScore)
