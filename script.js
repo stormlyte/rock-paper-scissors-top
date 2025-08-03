@@ -34,7 +34,6 @@ function playRound(userChoice, computerChoice) {
 		console.log("You win, scissors beats paper!!");
 		return userScore++;
 	} else if (humanChoice === computerChoice) {
-		console.log("It is a draw both has", computerChoice, ", try again!");
 		return console.log("It is a draw both has", computerChoice, ", try again!");
 	} else {
 		console.log(
